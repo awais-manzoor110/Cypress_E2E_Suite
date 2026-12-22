@@ -54,7 +54,7 @@ finish_button(){
 }
 
 success_message(){
-    cy.xpath(this.success_msg).should("have.text", "THANK YOU FOR YOUR ORDER")
+    cy.xpath(this.success_msg).should("have.text", "Thank you for your order!")
 }
 
 }
